@@ -1,0 +1,147 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#173b32">
+  <meta name="description" content="Пройди новогодний литературный тест и узнай, какую зимнюю книгу тебе стоит прочитать!">
+
+  <title>Новогодняя книга: что почитать?</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+
+  <div class="snow-layer" id="snowLayer"></div>
+
+  <header class="header">
+    <div class="header-decoration">✦ ❄ ✦</div>
+    <div class="logo">Зимняя книжная история</div>
+    <div class="header-decoration">✦ ❄ ✦</div>
+  </header>
+
+  <main class="main-container">
+
+    <!-- Стартовый экран -->
+    <section class="screen active" id="startScreen">
+
+      <div class="book-decoration">📖</div>
+
+      <p class="eyebrow">ВРЕМЯ ВОЛШЕБНЫХ ИСТОРИЙ</p>
+
+      <h1>Новогодняя книга:<br>
+        <span>что почитать?</span>
+      </h1>
+
+      <p class="intro">
+        У каждой зимы есть своя история.
+        Ответь на 8 вопросов, и мы подберём книгу,
+        которая подарит тебе настоящее праздничное настроение.
+      </p>
+
+      <div class="start-details">
+        <span>❄ 8 вопросов</span>
+        <span>📚 8 книг</span>
+        <span>✨ 1 рекомендация</span>
+      </div>
+
+      <button class="main-button" id="startButton">
+        Подобрать книгу <span>→</span>
+      </button>
+
+      <p class="small-note">Устройся поуютнее. Путешествие начинается!</p>
+
+    </section>
+
+
+    <!-- Экран вопросов -->
+    <section class="screen" id="quizScreen">
+
+      <div class="quiz-top">
+        <span class="question-counter" id="questionCounter">
+          Вопрос 1 из 8
+        </span>
+        <span class="quiz-icon">📚</span>
+      </div>
+
+      <div class="progress-track">
+        <div class="progress-fill" id="progressFill"></div>
+      </div>
+
+      <div class="question-card">
+
+        <p class="eyebrow">ТВОЁ ЛИТЕРАТУРНОЕ НАСТРОЕНИЕ</p>
+
+        <h2 id="questionText"></h2>
+
+        <div class="answers" id="answers"></div>
+
+        <div class="quiz-bottom">
+          <p class="hint">Выбери один вариант ответа</p>
+          <button class="main-button" id="nextButton" disabled>
+            Далее <span>→</span>
+          </button>
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- Экран результата -->
+    <section class="screen" id="resultScreen">
+
+      <p class="eyebrow">ТВОЯ ЗИМНЯЯ ЛИТЕРАТУРНАЯ НАХОДКА</p>
+
+      <h2 class="result-heading">Твоя новогодняя книга!</h2>
+
+      <div class="result-card">
+
+        <div class="book-cover-wrapper">
+          <img id="bookCover" src="" alt="Обложка рекомендованной книги">
+        </div>
+
+        <div class="book-info">
+          <p class="book-label">ТЕБЕ СТОИТ ПРОЧИТАТЬ</p>
+
+          <h3 id="bookTitle"></h3>
+
+          <p class="book-author" id="bookAuthor"></p>
+
+          <div class="book-description" id="bookDescription"></div>
+
+          <div class="why-box">
+            <strong>Почему эта книга?</strong>
+            <p id="bookReason"></p>
+          </div>
+        </div>
+
+      </div>
+
+      <p class="final-message">
+        ✨ Пусть эта история станет частью твоего зимнего волшебства!
+      </p>
+
+      <button class="main-button" id="restartButton">
+        Пройти тест ещё раз ↻
+      </button>
+
+    </section>
+
+  </main>
+
+  <footer>
+    <span>❄</span>
+    Новогодние истории начинаются с одной книги
+    <span>❄</span>
+  </footer>
+
+</body>
+</html>
